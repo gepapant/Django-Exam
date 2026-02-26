@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<title>Movie App</title>
+{% load static %}
+<link rel="stylesheet" href="{% static 'blog/css/style.css' %}">
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand" href="/">Movie App</a>
+<div>
+<a class="btn btn-outline-light me-2" href="{% url 'movie_list' %}">Ταινίες</a>
+<a class="btn btn-outline-light" href="{% url 'about' %}">About</a>
+</div>
+</div>
+</nav>
+
+
+{% block content %}{% endblock %}
+
+
+</body>
+</html>
+

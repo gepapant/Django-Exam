@@ -1,0 +1,21 @@
+{% extends 'blog/base.html' %}
+{% load static %}
+
+
+{% block content %}
+<div class="hero-section" style="background-image: url('{% static 'C:\django\blog\static\blog\images\theoffice.jpeg' %}');">
+<div class="overlay">
+<h1 class="display-3 text-white fw-bold">Movie App</h1>
+<div class="mt-4">
+<a href="{% url 'movie_list' %}" class="btn btn-primary btn-lg me-3">Προβολή Ταινιών</a>
+<a href="{% url 'about' %}" class="btn btn-outline-light btn-lg">About</a>
+</div>
+</div>
+
+
+<div class="sponsor">
+<p>Ευγενική χορηγία IHU</p>
+<img src="{% static 'C:\django\blog\static\blog\images\ihu.jpg' %}" alt="IHU" width="120">
+</div>
+</div>
+{% endblock %}

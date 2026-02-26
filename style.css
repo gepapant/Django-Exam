@@ -1,0 +1,80 @@
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: #f5f6fa;
+color: #333;
+}
+
+
+h1, h2 {
+margin-bottom: 20px;
+}
+
+
+/* ===== Hero Section ===== */
+.hero-section {
+position: relative;
+height: 100vh;
+background-size: cover;
+background-position: center;
+}
+
+
+.overlay {
+height: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+background-color: rgba(0,0,0,0.6);
+text-align: center;
+}
+
+
+.sponsor {
+position: absolute;
+bottom: 20px;
+left: 20px;
+color: white;
+font-size: 14px;
+}
+
+
+/* ===== Movie List ===== */
+.movie-item {
+background: white;
+padding: 15px 20px;
+margin-bottom: 12px;
+border-radius: 10px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.movie-item:hover {
+transform: translateY(-4px);
+box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+.movie-item a {
+text-decoration: none;
+font-size: 18px;
+font-weight: 500;
+color: #0d6efd;
+}
+
+
+.movie-item a:hover {
+text-decoration: underline;
+}
+
+
+/* ===== Forms ===== */
+input[type="text"], select {
+padding: 8px 12px;
+border-radius: 6px;
+}
+
+.about {    
+background:#0d6efd
+}
